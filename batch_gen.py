@@ -99,9 +99,9 @@ def create_batches():
 
         # save tensors defining training batch
         torch.save(data_x, 'batches/train_' + str(i) + '_patterson.pt')  
-        torch.save(data_ps, 'patterson_pt_scaled_affine/train_' + str(i) + '_ps.pt')
-        torch.save(new_scale, 'patterson_pt_scaled_affine/train_' + str(i) + '_scale.pt')
-        torch.save(data_y, 'electron_density_pt_scaled_affine/train_' + str(i) + '.pt')
+        torch.save(data_ps, 'batches/train_' + str(i) + '_ps.pt')
+        torch.save(new_scale, 'batches/train_' + str(i) + '_scale.pt')
+        torch.save(data_y, 'batches/train_' + str(i) + '.pt')
 
 
         
