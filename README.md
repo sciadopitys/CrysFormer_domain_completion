@@ -9,3 +9,5 @@ We omit a subset of residues from these partial structures to simulate realistic
 We feed these into a hybrid 3D convolutional and vision transformer neural network and further use a recycling training process to produce electron density map estimates, which are subsequently processed into complete atomic models via standard crystallographic refinement programs.
 We demonstrate the effectiveness of our approach by generating synthetic datasets comprising small protein domains of 50-150 residues extracted from Protein Data Bank entries and placed in up to five crystal space groups.
 Our results show that we can successfully complete the regions truncated from the partial structure templates on a test set of examples not present in the training set, as well as on a small set of real-world, single-domain proteins.
+
+This repository will contain the scripts and input files corresponding to an initial training run on dataset DD, introduced in our aforementioned work.
